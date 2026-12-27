@@ -61,7 +61,6 @@ export default function BookDetails({ book, onBack }: { book: Book; onBack: () =
           <button onClick={onBack} aria-label="Back" className="text-2xl leading-none"><IoArrowBack />
 </button>
           <h1 className="text-base font-medium">Book Details</h1>
-          <span className="ml-auto">⋮</span>
         </div>
       </header>
       <main className="mx-auto max-w-3xl px-4 py-4">
